@@ -1,0 +1,10 @@
+{
+  "name": "yunjianqin",
+  "productName": "云间琴",
+  "version": "1.0.0",
+  "description": "云间琴 — 治愈系自由演奏乐器（桌面版）",
+  "main": "main.cjs",
+  "private": true,
+  "author": "男娘沫兮花落喵 (FemboyYora)",
+  "license": "MIT"
+}

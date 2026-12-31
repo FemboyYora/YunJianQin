@@ -1,0 +1,158 @@
+{
+  "piano": [
+    {
+      "midi": 48,
+      "src": "tone"
+    },
+    {
+      "midi": 52,
+      "src": "tone"
+    },
+    {
+      "midi": 56,
+      "src": "tone"
+    },
+    {
+      "midi": 60,
+      "src": "tone"
+    },
+    {
+      "midi": 64,
+      "src": "tone"
+    },
+    {
+      "midi": 68,
+      "src": "tone"
+    },
+    {
+      "midi": 72,
+      "src": "tone"
+    },
+    {
+      "midi": 76,
+      "src": "tone"
+    },
+    {
+      "midi": 80,
+      "src": "tone"
+    },
+    {
+      "midi": 84,
+      "src": "tone"
+    },
+    {
+      "midi": 88,
+      "src": "tone"
+    },
+    {
+      "midi": 92,
+      "src": "tone"
+    },
+    {
+      "midi": 96,
+      "src": "tone"
+    },
+    {
+      "midi": 100,
+      "src": "tone"
+    },
+    {
+      "midi": 104,
+      "src": "tone"
+    },
+    {
+      "midi": 108,
+      "src": "tone"
+    }
+  ],
+  "harp": [
+    {
+      "midi": 48,
+      "src": "tone"
+    },
+    {
+      "midi": 52,
+      "src": "tone"
+    },
+    {
+      "midi": 55,
+      "src": "tone"
+    },
+    {
+      "midi": 59,
+      "src": "tone"
+    },
+    {
+      "midi": 62,
+      "src": "tone"
+    },
+    {
+      "midi": 65,
+      "src": "tone"
+    },
+    {
+      "midi": 69,
+      "src": "tone"
+    },
+    {
+      "midi": 72,
+      "src": "tone"
+    },
+    {
+      "midi": 76,
+      "src": "tone"
+    },
+    {
+      "midi": 79,
+      "src": "tone"
+    },
+    {
+      "midi": 83,
+      "src": "tone"
+    },
+    {
+      "midi": 86,
+      "src": "tone"
+    },
+    {
+      "midi": 89,
+      "src": "tone"
+    },
+    {
+      "midi": 93,
+      "src": "tone"
+    },
+    {
+      "midi": 95,
+      "src": "tone"
+    },
+    {
+      "midi": 98,
+      "src": "tone"
+    },
+    {
+      "midi": 101,
+      "src": "tone"
+    },
+    {
+      "midi": 104,
+      "src": "fluid"
+    },
+    {
+      "midi": 105,
+      "src": "fluid"
+    },
+    {
+      "midi": 106,
+      "src": "fluid"
+    },
+    {
+      "midi": 107,
+      "src": "fluid"
+    },
+    {
+      "midi": 108,
+      "src": "fluid"
+    }
+  ]
+}
